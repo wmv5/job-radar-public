@@ -1,0 +1,4 @@
+data/.judge-cwd/
+.venv/
+__pycache__/
+data/pending/
